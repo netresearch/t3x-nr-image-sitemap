@@ -1,5 +1,5 @@
 .. SPDX-License-Identifier: AGPL-3.0-or-later
-.. SPDX-FileCopyrightText: Netresearch DTT GmbH
+.. SPDX-FileCopyrightText: Lufox Digital GmbH
 
 ================
 nr_image_sitemap
@@ -40,7 +40,7 @@ automatically.
 
 **Static template (sys_template)**
 
-Alternatively include the static template *Netresearch: Image Sitemap* in the template
+Alternatively include the static template *Lufox: Image Sitemap* in the template
 record of your root page.
 
 Configuration

@@ -1,5 +1,5 @@
 <!-- SPDX-License-Identifier: AGPL-3.0-or-later -->
-<!-- SPDX-FileCopyrightText: Netresearch DTT GmbH -->
+<!-- SPDX-FileCopyrightText: Lufox Digital GmbH -->
 # Security Policy
 
 ## Supported Versions
@@ -14,7 +14,7 @@
 
 ### How to Report
 
-Use [GitHub Security Advisories](https://github.com/netresearch/t3x-nr-image-sitemap/security/advisories/new) to report vulnerabilities privately.
+Use [GitHub Security Advisories](https://github.com/lufox-digital/t3x-nr-image-sitemap/security/advisories/new) to report vulnerabilities privately.
 
 ### What to Include
 

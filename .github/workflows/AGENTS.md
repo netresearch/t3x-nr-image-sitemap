@@ -1,12 +1,12 @@
 <!-- SPDX-License-Identifier: AGPL-3.0-or-later -->
-<!-- SPDX-FileCopyrightText: Netresearch DTT GmbH -->
+<!-- SPDX-FileCopyrightText: Lufox Digital GmbH -->
 <!-- Managed by agent: keep sections and order; edit content, not structure. Last updated: 2026-08-19 -->
 
 # AGENTS.md — workflows
 
 <!-- AGENTS-GENERATED:START overview -->
 ## Overview
-Every workflow here is a thin caller of a central reusable in `netresearch/.github` or `netresearch/typo3-ci-workflows`. Repo-local files carry only triggers, per-job `permissions`, and `with:` inputs; the actual steps, checkout pins, and harden-runner live in the reusables.
+Every workflow here is a thin caller of a central reusable in `lufox-digital/.github` or `lufox-digital/typo3-ci-workflows`. Repo-local files carry only triggers, per-job `permissions`, and `with:` inputs; the actual steps, checkout pins, and harden-runner live in the reusables.
 <!-- AGENTS-GENERATED:END overview -->
 
 <!-- AGENTS-GENERATED:START filemap -->
@@ -15,7 +15,7 @@ Every workflow here is a thin caller of a central reusable in `netresearch/.gith
 |------|---------|
 | `ci.yml` | Test matrix (PHP 8.2-8.6 × TYPO3 ^13.4/^14.3, pins `typo3/cms-core` + `typo3/cms-seo` per leg) via `typo3-ci-workflows/ci.yml` — intentional-drift, customize here |
 | `checks.yml` | Security/quality jobs + `All security checks` gate — byte-identical to the org template, drift-enforced, DO NOT edit locally |
-| `check-template-drift.yml` | Fails CI when drift-governed files diverge from `netresearch/.github/templates/typo3-extension/` |
+| `check-template-drift.yml` | Fails CI when drift-governed files diverge from `lufox-digital/.github/templates/typo3-extension/` |
 | `release.yml` | Tag-triggered GitHub release + TER publish; tags have NO `v` prefix (e.g. `14.0.0`) — intentional-drift |
 | `auto-merge-deps.yml` | Auto-merge for Dependabot/Renovate PRs (`pull_request_target`, no head checkout) |
 | `community.yml` | Stale-issue handling + first-contribution greeting |
@@ -25,7 +25,7 @@ Every workflow here is a thin caller of a central reusable in `netresearch/.gith
 
 <!-- AGENTS-GENERATED:START setup -->
 ## Workflow files
-- Drift governance: `.github/template.yaml` declares `template: typo3-extension`; only `ci.yml` and `release.yml` are listed as intentional-drift. Everything else must stay byte-identical to the template — change it upstream in `netresearch/.github`, not here. New files (not present in the template) are not byte-compared.
+- Drift governance: `.github/template.yaml` declares `template: typo3-extension`; only `ci.yml` and `release.yml` are listed as intentional-drift. Everything else must stay byte-identical to the template — change it upstream in `lufox-digital/.github`, not here. New files (not present in the template) are not byte-compared.
 - Required checks on `main` (rulesets): `All security checks`, `CodeQL`, `DCO`, `Opengrep OSS`, `betterleaks`, `ci / All CI checks`, `zizmor`.
 <!-- AGENTS-GENERATED:END setup -->
 
@@ -78,7 +78,7 @@ Both core packages must be pinned per matrix leg — with only `typo3/cms-core` 
 
 <!-- AGENTS-GENERATED:START checklist -->
 ## PR/commit checklist
-- [ ] Change belongs here — drift-governed files (`checks.yml`, `community.yml`, ...) are edited in `netresearch/.github/templates/typo3-extension/`, only `ci.yml`/`release.yml` in-repo
+- [ ] Change belongs here — drift-governed files (`checks.yml`, `community.yml`, ...) are edited in `lufox-digital/.github/templates/typo3-extension/`, only `ci.yml`/`release.yml` in-repo
 - [ ] `permissions` blocks are minimal and per-job
 - [ ] Any direct `uses:` step pinned to a full SHA with version comment
 - [ ] `pull_request_target` additions carry the zizmor ignore comment + justification
@@ -93,8 +93,8 @@ Both core packages must be pinned per matrix leg — with only `typo3/cms-core` 
 
 <!-- AGENTS-GENERATED:START help -->
 ## When stuck
-- Central reusables: https://github.com/netresearch/.github and https://github.com/netresearch/typo3-ci-workflows
-- Template source for drift-governed files: `netresearch/.github/templates/typo3-extension/`
+- Central reusables: https://github.com/lufox-digital/.github and https://github.com/lufox-digital/typo3-ci-workflows
+- Template source for drift-governed files: `lufox-digital/.github/templates/typo3-extension/`
 - GitHub Actions workflow syntax: https://docs.github.com/en/actions/reference/workflow-syntax-for-github-actions
 - The long comments inside `checks.yml` and `release.yml` document the non-obvious decisions (gate vs. required checks, merge-queue behavior, tag scheme)
 <!-- AGENTS-GENERATED:END help -->

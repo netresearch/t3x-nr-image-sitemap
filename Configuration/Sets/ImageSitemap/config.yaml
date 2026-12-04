@@ -1,7 +1,7 @@
 # SPDX-License-Identifier: AGPL-3.0-or-later
-# SPDX-FileCopyrightText: Netresearch DTT GmbH
+# SPDX-FileCopyrightText: Lufox Digital GmbH
 
 name: netresearch/image-sitemap
-label: 'Netresearch: Image Sitemap'
+label: 'Lufox: Image Sitemap'
 dependencies:
   - typo3/seo-sitemap

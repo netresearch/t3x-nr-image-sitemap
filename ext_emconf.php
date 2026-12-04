@@ -4,7 +4,7 @@
  * This file is part of the package netresearch/nr-image-sitemap.
  *
  * SPDX-License-Identifier: AGPL-3.0-or-later
- * SPDX-FileCopyrightText: Netresearch DTT GmbH
+ * SPDX-FileCopyrightText: Lufox Digital GmbH
  *
  * For the full copyright and license information, please read the
  * LICENSE file that was distributed with this source code.
@@ -33,6 +33,6 @@ $EM_CONF[$_EXTKEY] = [
     ],
     'state'          => 'stable',
     'author'         => 'Rico Sonntag',
-    'author_email'   => 'rico.sonntag@netresearch.de',
-    'author_company' => 'Netresearch DTT GmbH',
+    'author_email'   => 'rico.sonntag@lufox.de',
+    'author_company' => 'Lufox Digital GmbH',
 ];
