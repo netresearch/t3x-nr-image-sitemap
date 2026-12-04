@@ -4,7 +4,7 @@
  * This file is part of the package netresearch/nr-image-sitemap.
  *
  * SPDX-License-Identifier: AGPL-3.0-or-later
- * SPDX-FileCopyrightText: Netresearch DTT GmbH
+ * SPDX-FileCopyrightText: Lufox Digital GmbH
  *
  * For the full copyright and license information, please read the
  * LICENSE file that was distributed with this source code.
@@ -31,10 +31,10 @@ use TYPO3\CMS\Extbase\Persistence\Repository;
 /**
  * The image file reference repository.
  *
- * @author  Rico Sonntag <rico.sonntag@netresearch.de>
+ * @author  Rico Sonntag <rico.sonntag@lufox.de>
  * @license AGPL-3.0-or-later https://www.gnu.org/licenses/agpl-3.0.html
  *
- * @see    https://www.netresearch.de
+ * @see    https://www.lufox.de/
  *
  * @extends Repository<ImageFileReference>
  */

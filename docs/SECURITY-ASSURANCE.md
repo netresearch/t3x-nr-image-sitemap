@@ -1,8 +1,8 @@
 <!-- SPDX-License-Identifier: AGPL-3.0-or-later -->
-<!-- SPDX-FileCopyrightText: Netresearch DTT GmbH -->
+<!-- SPDX-FileCopyrightText: Lufox Digital GmbH -->
 # Security assurance
 
-What users of `nr_image_sitemap` can and cannot expect in terms of security, and the argument for it: which records and files end up in the public image sitemap, how the output is encoded, which configuration the extension trusts, the threat model, trust boundaries, the design principles applied and how common weaknesses are countered. Every claim names the file that implements it or the test that checks it. Components and data flow: [ARCHITECTURE.md](https://github.com/netresearch/t3x-nr-image-sitemap/blob/main/docs/ARCHITECTURE.md) (in the repository; release archives leave it out). Vulnerability reporting: [SECURITY.md](../SECURITY.md).
+What users of `nr_image_sitemap` can and cannot expect in terms of security, and the argument for it: which records and files end up in the public image sitemap, how the output is encoded, which configuration the extension trusts, the threat model, trust boundaries, the design principles applied and how common weaknesses are countered. Every claim names the file that implements it or the test that checks it. Components and data flow: [ARCHITECTURE.md](https://github.com/lufox-digital/t3x-nr-image-sitemap/blob/main/docs/ARCHITECTURE.md) (in the repository; release archives leave it out). Vulnerability reporting: [SECURITY.md](../SECURITY.md).
 
 The document describes the code on `main`. Statements about TYPO3 behaviour were read in TYPO3 14.3.7 (the version a `composer install` resolved on 2026-09-30) and in the tag `v13.4.35` of TYPO3 13.4, the two LTS versions the extension supports (`composer.json`).
 
